@@ -1,10 +1,25 @@
-son=int(input("3 xonali son kiriting:"))
-birlar=son%10
-onlar=(son//10)%10
-yuzlar=son//100
+mahsulot1=input("1-mahsulot nomini kiriting:")
+narx1=float(input("narxini kiriting:"))
+son1=int(input("sonini kiriting:"))
 
-yigindi=birlar+onlar+yuzlar
-teskari=birlar*100+onlar*10+yuzlar
+mahsulot2=input("2-mahsulot nomini kiriting:")
+narx2=float(input("narxini kiriting:"))
+son2=int(input("sonini kiriting:"))
 
-print("yig'indisi: ", yigindi)
-print("teskarisi: ", teskari)
+jami=(son1*narx1+son2*narx2)
+print("Jami narx:", jami)
+pul=float(input("Pulingizni kiriting:"))
+chegirma=(jami*0.1)
+qaytim=(pul-jami)
+
+print("=====FAYOZIDDIN MARKET=====")
+print("sana: 13.12.2026  soat: 12:30")
+print("-----sizning xaridingiz-----")
+print("1-Mahsulot:", mahsulot1, "Narxi:", narx1, "Soni:", son1,"ta")
+print("2-Mahsulot:", mahsulot2, "Narxi:", narx2, "Soni:", son2,"ta")
+print("=====SUMMA=====")
+print("Umumiy Summa: ", jami, "so'm")
+print("10 foiz chegirma: ", chegirma)
+print("To'lanadigan summa: ", jami-chegirma)
+print("Qaytimingiz:", chegirma+qaytim)
+print("====XARIDINGIZ UCHUN RAXMAT====")
