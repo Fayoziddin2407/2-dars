@@ -1,0 +1,10 @@
+ism=input("Ism: ")
+familiya=input("Familiya: ")
+kasb=input("Kasb: ")
+telefon=input("Telefon: ")
+
+print("="*30)
+print(ism.upper(), familiya.upper())
+print("Kasb:", kasb)
+print("Tel:", telefon)
+print("="*30)
